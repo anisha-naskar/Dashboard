@@ -1,0 +1,148 @@
+
+export const initialOrders = [
+  {
+    id: "ORD-1001",
+    customer: "Aarav Sharma",
+    email: "aarav@gmail.com",
+    avatar: "AS",
+    product: "Wireless Headphones",
+    category: "Electronics",
+    amount: 4500,
+    quantity: 2,
+    status: "Completed",
+    date: "2026-12-02",
+    payment: "Paid"
+  },
+  {
+    id: "ORD-1002",
+    customer: "Priya Das",
+    email: "priya@gmail.com",
+    avatar: "PD",
+    product: "Summer Dress",
+    category: "Fashion",
+    amount: 2200,
+    quantity: 1,
+    status: "Processing",
+    date: "2026-12-03",
+    payment: "Paid"
+  },
+  {
+    id: "ORD-1003",
+    customer: "Rohan Mehta",
+    email: "rohan@gmail.com",
+    avatar: "RM",
+    product: "Smart Watch",
+    category: "Electronics",
+    amount: 6500,
+    quantity: 1,
+    status: "Pending",
+    date: "2026-12-04",
+    payment: "Unpaid"
+  },
+  {
+    id: "ORD-1004",
+    customer: "Ananya Roy",
+    email: "ananya@gmail.com",
+    avatar: "AR",
+    product: "Skincare Kit",
+    category: "Beauty",
+    amount: 1800,
+    quantity: 2,
+    status: "Completed",
+    date: "2026-12-05",
+    payment: "Paid"
+  },
+  {
+    id: "ORD-1005",
+    customer: "Ishita Sen",
+    email: "ishita@gmail.com",
+    avatar: "IS",
+    product: "Running Shoes",
+    category: "Fashion",
+    amount: 3200,
+    quantity: 1,
+    status: "Cancelled",
+    date: "2026-12-06",
+    payment: "Refunded"
+  },
+  {
+    id: "ORD-1006",
+    customer: "Kabir Patel",
+    email: "kabir@gmail.com",
+    avatar: "KP",
+    product: "Office Chair",
+    category: "Furniture",
+    amount: 8500,
+    quantity: 1,
+    status: "Processing",
+    date: "2026-12-07",
+    payment: "Paid"
+  },
+  {
+    id: "ORD-1007",
+    customer: "Meera Kapoor",
+    email: "meera@gmail.com",
+    avatar: "MK",
+    product: "Bluetooth Speaker",
+    category: "Electronics",
+    amount: 2800,
+    quantity: 1,
+    status: "Completed",
+    date: "2026-12-08",
+    payment: "Paid"
+  },
+  {
+    id: "ORD-1008",
+    customer: "Arjun Bose",
+    email: "arjun@gmail.com",
+    avatar: "AB",
+    product: "Table Lamp",
+    category: "Home",
+    amount: 1500,
+    quantity: 1,
+    status: "Pending",
+    date: "2026-12-09",
+    payment: "Unpaid"
+  },
+  {
+    id: "ORD-1009",
+    customer: "Diya Ghosh",
+    email: "diya@gmail.com",
+    avatar: "DG",
+    product: "Face Serum",
+    category: "Beauty",
+    amount: 1200,
+    quantity: 1,
+    status: "Completed",
+    date: "2026-12-10",
+    payment: "Paid"
+  },
+  {
+    id: "ORD-1010",
+    customer: "Vivaan Roy",
+    email: "vivaan@gmail.com",
+    avatar: "VR",
+    product: "Travel Backpack",
+    category: "Fashion",
+    amount: 2600,
+    quantity: 1,
+    status: "Processing",
+    date: "2026-12-11",
+    payment: "Paid"
+  }
+];
+
+export const initialSales = [
+  { month: "Jan", revenue: 18000, sales: 32 },
+  { month: "Feb", revenue: 22000, sales: 42 },
+  { month: "Mar", revenue: 19500, sales: 37 },
+  { month: "Apr", revenue: 28000, sales: 53 },
+  { month: "May", revenue: 25000, sales: 48 },
+  { month: "Jun", revenue: 34000, sales: 65 },
+  { month: "Jul", revenue: 31000, sales: 59 },
+  { month: "Aug", revenue: 39000, sales: 75 },
+  { month: "Sep", revenue: 36000, sales: 68 },
+  { month: "Oct", revenue: 44000, sales: 85 },
+  { month: "Nov", revenue: 48000, sales: 92 },
+  { month: "Dec", revenue: 52000, sales: 105 }
+];
